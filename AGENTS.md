@@ -9,7 +9,7 @@ identity data. The workspace rules are in `../AGENTS.md`; dependencies are in `c
 
 ## How it works
 - `CurrentUser::getUserIdentity()` returns username and email from the identity data (`getData()`, never magic
-  properties), `UserIdentityException` when missing. The user menus of project-backend-ui and project-front-ui use it.
+  properties), `UserIdentityException` when missing. The user menus of project-front-ui and of the administration in project-preset use it.
 - `CurrentUser` has no permission checks: menus and buttons use `Drago\Permission\Privilege::isAllowed()` with
   Nette's `User`.
 
